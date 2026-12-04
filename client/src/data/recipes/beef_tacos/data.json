@@ -1,0 +1,85 @@
+{
+    "name": "Beef Tacos",
+    "cuisine": "Mexican",
+    "description": "Seasoned ground beef tacos piled high with lettuce, tomato, cheese and salsa.",
+    "instructions": [
+        {
+            "text": "Dice the onion and cook it in the olive oil over medium heat until soft",
+            "timeRequired": 5
+        },
+        {
+            "text": "Add the ground beef and cook, breaking it up, until browned",
+            "timeRequired": 7
+        },
+        {
+            "text": "Stir in the chili powder, cumin, paprika, garlic powder, salt and a splash of water and simmer",
+            "timeRequired": 5
+        },
+        {
+            "text": "Warm the tortillas in a dry pan or the microwave",
+            "timeRequired": 2
+        },
+        {
+            "text": "Fill the tortillas with beef and top with lettuce, tomato, cheddar, salsa and sour cream",
+            "timeRequired": 0
+        }
+    ],
+    "ingredientList": [
+        {
+            "Ingredient": "Ground beef",
+            "amount": "500 grams"
+        },
+        {
+            "Ingredient": "Tortillas",
+            "amount": "8 small"
+        },
+        {
+            "Ingredient": "Yellow onion",
+            "amount": "1"
+        },
+        {
+            "Ingredient": "Olive oil",
+            "amount": "1 tablespoon"
+        },
+        {
+            "Ingredient": "Chili powder",
+            "amount": "1 tablespoon"
+        },
+        {
+            "Ingredient": "Cumin",
+            "amount": "1 teaspoon"
+        },
+        {
+            "Ingredient": "Paprika",
+            "amount": "1 teaspoon"
+        },
+        {
+            "Ingredient": "Garlic powder",
+            "amount": "1/2 teaspoon"
+        },
+        {
+            "Ingredient": "Salt",
+            "amount": "1/2 teaspoon"
+        },
+        {
+            "Ingredient": "Lettuce",
+            "amount": "2 cups shredded"
+        },
+        {
+            "Ingredient": "Tomato",
+            "amount": "2"
+        },
+        {
+            "Ingredient": "Cheddar cheese",
+            "amount": "100 grams"
+        },
+        {
+            "Ingredient": "Salsa",
+            "amount": "1/2 cup"
+        },
+        {
+            "Ingredient": "Sour cream",
+            "amount": "1/2 cup"
+        }
+    ]
+}

@@ -1,0 +1,70 @@
+{
+    "name": "Simple Macaroni and Cheese",
+    "cuisine": "Unknown",
+    "timeRequired": 30,
+    "description": "A very quick and easy fix to a tasty side-dish. Fancy, designer mac and cheese often costs forty or fifty dollars to prepare when you have so many exotic and expensive cheeses, but they aren't always the best tasting. This recipe is cheap and tasty.",
+    "instructions": [
+        {
+            "text": "Bring a large pot of lightly salted water to a boil",
+            "timeRequired": 1
+        },
+        {
+            "text": "Cook elbow macaroni in the boiling water, stirring occasionally until cooked through but firm to the bite, 8 minutes",
+            "timeRequired": 1
+        },
+        {
+            "text": "Drain",
+            "timeRequired": 1
+        },
+        {
+            "text": "Melt butter in a saucepan over medium heat; stir in flour, salt, and pepper until smooth, about 5 minutes",
+            "timeRequired": 1
+        },
+        {
+            "text": "Slowly pour milk into butter-flour mixture while continuously stirring until mixture is smooth and bubbling, about 5 minutes",
+            "timeRequired": 1
+        },
+        {
+            "text": "Add Cheddar cheese to milk mixture and stir until cheese is melted, 2 to 4 minutes",
+            "timeRequired": 1
+        },
+        {
+            "text": "Fold macaroni into cheese sauce until coated",
+            "timeRequired": 1
+        },
+        {
+            "text": "",
+            "timeRequired": 1
+        }
+    ],
+    "ingredientList": [
+        {
+        "Ingredient": "Macaroni",
+        "amount": "1 (8 ounce) box elbow macaroni"
+        },
+        {
+        "Ingredient": "Butter",
+        "amount": "¼ cup butter"
+        },
+        {
+        "Ingredient": "All-purpose flour",
+        "amount": "¼ cup all-purpose flour"
+        },
+        {
+        "Ingredient": "Salt",
+        "amount": "½ teaspoon salt"
+        },
+        {
+        "Ingredient": "Black pepper",
+        "amount": "ground black pepper to taste"
+        },
+        {
+        "Ingredient": "Milk",
+        "amount": "2 cups milk"
+        },
+        {
+        "Ingredient": "Cheddar cheese",
+        "amount": "2 cups shredded Cheddar cheese"
+        }
+    ]
+}

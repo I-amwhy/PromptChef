@@ -1,0 +1,161 @@
+/* The recipe editor (new and edit) reuses the recipe page's look (RecipePage.css), with sunken fields in place of text. */
+
+.recipe-editor__input {
+  display: block;
+  width: 100%;
+  height: 32px;
+  padding: 0 8px;
+  border: none;
+  border-radius: 0;
+  outline: none;
+  color: #000;
+  font: inherit;
+  /* 16px keeps iOS from zooming in on focus. */
+  font-size: 16px;
+}
+
+.recipe-editor__input::placeholder {
+  color: var(--w95-shadow);
+}
+
+textarea.recipe-editor__input {
+  height: auto;
+  padding: 6px 8px;
+  resize: vertical;
+  line-height: 1.4;
+}
+
+.recipe-editor__name {
+  height: 38px;
+  margin-top: 8px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.recipe-editor__meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0 10px;
+}
+
+.recipe-editor__total {
+  flex: none;
+  font-size: 12px;
+}
+
+.recipe-editor__photo-actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.recipe-editor__photo-actions .btn {
+  font-size: 13px;
+}
+
+.recipe-editor__description {
+  margin-top: 10px;
+}
+
+/* Ingredient rows: name, amount field, ×. */
+.recipe-editor__ingredients {
+  margin-bottom: 8px;
+}
+
+.recipe-editor__ingredients li {
+  align-items: center;
+  gap: 6px;
+  padding: 4px 4px 4px 8px;
+}
+
+.recipe-editor__ingredient-name {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.recipe-editor__amount {
+  flex: none;
+  width: 42%;
+  height: 28px;
+}
+
+/* Step rows: number, instructions, then minutes and × on the right. */
+.recipe-editor__steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.recipe-editor__steps li {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: start;
+  gap: 6px;
+}
+
+.recipe-editor__steps li + li {
+  margin-top: 8px;
+}
+
+.recipe-editor__step-number {
+  min-width: 1.4em;
+  padding-top: 6px;
+  text-align: right;
+}
+
+.recipe-editor__step-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.recipe-editor__minutes {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+}
+
+.recipe-editor__minutes .recipe-editor__input {
+  width: 56px;
+  height: 28px;
+  padding: 0 4px;
+}
+
+.recipe-editor__add-step {
+  margin-top: 10px;
+}
+
+.recipe-editor__add-step svg {
+  width: 12px;
+  height: 12px;
+}
+
+/* Same white banner as the pantry page's error. */
+.recipe-editor__problems {
+  margin-top: 16px;
+  padding: 6px 10px;
+  background: #fff;
+  border: 1px solid #000;
+  font-size: 13px;
+}
+
+.recipe-editor__problems ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+/* Cancel / Save, bottom right like a dialog's buttons. */
+.recipe-editor__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.recipe-editor__actions .btn {
+  min-width: 88px;
+  min-height: 36px;
+}

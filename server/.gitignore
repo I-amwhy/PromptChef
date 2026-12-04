@@ -1,0 +1,6 @@
+node_modules
+# Live data written by the app; the server creates it (empty) on first run.
+db.json
+db.json.tmp
+# Recipe photos uploaded in the app.
+uploads/

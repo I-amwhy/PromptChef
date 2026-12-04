@@ -1,0 +1,14 @@
+{
+  "name": "promptchef",
+  "private": true,
+  "scripts": {
+    "setup": "npm install && npm install --prefix client && npm install --prefix server",
+    "build": "npm run build --prefix client && npm run typecheck --prefix server",
+    "dev": "concurrently --names server,client --prefix-colors blue,green --kill-others-on-fail \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "start": "npm run setup && npm run build && npm run dev",
+    "test": "concurrently --group --names server,client --prefix-colors blue,green \"npm test --prefix server\" \"npm test --prefix client\""
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.6"
+  }
+}

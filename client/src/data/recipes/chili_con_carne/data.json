@@ -1,0 +1,97 @@
+{
+    "name": "Chili con Carne",
+    "cuisine": "American",
+    "description": "A hearty, slow-simmered beef and bean chili that tastes even better the next day.",
+    "instructions": [
+        {
+            "text": "Cook the diced onion and bell pepper in the olive oil until soft",
+            "timeRequired": 6
+        },
+        {
+            "text": "Add the garlic and ground beef and cook until the beef is browned",
+            "timeRequired": 8
+        },
+        {
+            "text": "Stir in the chili powder, cumin, smoked paprika and oregano and cook for a minute",
+            "timeRequired": 1
+        },
+        {
+            "text": "Add the diced tomatoes, tomato paste, beef broth and kidney beans",
+            "timeRequired": 2
+        },
+        {
+            "text": "Simmer uncovered, stirring now and then, until thick",
+            "timeRequired": 45
+        },
+        {
+            "text": "Season with salt and serve with sour cream and cheddar",
+            "timeRequired": 0
+        }
+    ],
+    "ingredientList": [
+        {
+            "Ingredient": "Ground beef",
+            "amount": "500 grams"
+        },
+        {
+            "Ingredient": "Kidney beans",
+            "amount": "1 can (400 grams), drained"
+        },
+        {
+            "Ingredient": "Diced tomatoes",
+            "amount": "1 can (400 grams)"
+        },
+        {
+            "Ingredient": "Tomato paste",
+            "amount": "2 tablespoons"
+        },
+        {
+            "Ingredient": "Beef broth",
+            "amount": "1 cup"
+        },
+        {
+            "Ingredient": "Yellow onion",
+            "amount": "1"
+        },
+        {
+            "Ingredient": "Bell pepper",
+            "amount": "1"
+        },
+        {
+            "Ingredient": "Garlic",
+            "amount": "3 cloves"
+        },
+        {
+            "Ingredient": "Chili powder",
+            "amount": "2 tablespoons"
+        },
+        {
+            "Ingredient": "Cumin",
+            "amount": "2 teaspoons"
+        },
+        {
+            "Ingredient": "Smoked paprika",
+            "amount": "1 teaspoon"
+        },
+        {
+            "Ingredient": "Oregano",
+            "amount": "1 teaspoon"
+        },
+        {
+            "Ingredient": "Olive oil",
+            "amount": "1 tablespoon"
+        },
+        {
+            "Ingredient": "Salt",
+            "amount": "to taste"
+        },
+        {
+            "Ingredient": "Sour cream",
+            "amount": "for serving"
+        },
+        {
+            "Ingredient": "Cheddar cheese",
+            "amount": "for serving"
+        }
+    ]
+}

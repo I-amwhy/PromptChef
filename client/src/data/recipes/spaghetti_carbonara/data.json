@@ -1,0 +1,53 @@
+{
+    "name": "Spaghetti Carbonara",
+    "cuisine": "Italian",
+    "description": "A creamy Roman pasta made with eggs, parmesan and crispy bacon. No cream needed.",
+    "instructions": [
+        {
+            "text": "Bring a large pot of salted water to a boil and cook the spaghetti until al dente",
+            "timeRequired": 10
+        },
+        {
+            "text": "While the pasta cooks, fry the chopped bacon in a pan until crispy",
+            "timeRequired": 8
+        },
+        {
+            "text": "Whisk the eggs, grated parmesan and plenty of black pepper together in a bowl",
+            "timeRequired": 0
+        },
+        {
+            "text": "Reserve a cup of pasta water, then drain the spaghetti and add it to the bacon pan off the heat",
+            "timeRequired": 0
+        },
+        {
+            "text": "Pour in the egg mixture and toss quickly, adding splashes of pasta water until silky",
+            "timeRequired": 2
+        }
+    ],
+    "ingredientList": [
+        {
+            "Ingredient": "Spaghetti",
+            "amount": "400 grams"
+        },
+        {
+            "Ingredient": "Bacon",
+            "amount": "150 grams"
+        },
+        {
+            "Ingredient": "Eggs",
+            "amount": "3"
+        },
+        {
+            "Ingredient": "Parmesan",
+            "amount": "75 grams"
+        },
+        {
+            "Ingredient": "Black pepper",
+            "amount": "1 teaspoon"
+        },
+        {
+            "Ingredient": "Salt",
+            "amount": "to taste"
+        }
+    ]
+}

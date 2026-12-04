@@ -1,0 +1,53 @@
+/* Windows 95 scrollbars. */
+
+::-webkit-scrollbar {
+  width: 16px;
+  height: 16px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: var(--w95-face);
+  background-image: conic-gradient(
+    var(--w95-highlight) 25%,
+    var(--w95-face) 0 50%,
+    var(--w95-highlight) 0 75%,
+    var(--w95-face) 0
+  );
+  background-size: 2px 2px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--w95-face);
+  box-shadow: var(--bevel-raised);
+}
+
+::-webkit-scrollbar-button:single-button {
+  display: block;
+  width: 16px;
+  height: 16px;
+  background: var(--w95-face) center / 8px no-repeat;
+  box-shadow: var(--bevel-raised);
+}
+
+::-webkit-scrollbar-button:single-button:active {
+  box-shadow: var(--bevel-pressed);
+}
+
+::-webkit-scrollbar-button:single-button:vertical:decrement {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath d='M0 6h8L4 2z'/%3E%3C/svg%3E");
+}
+
+::-webkit-scrollbar-button:single-button:vertical:increment {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath d='M0 2h8L4 6z'/%3E%3C/svg%3E");
+}
+
+::-webkit-scrollbar-corner {
+  background: var(--w95-face);
+}
+
+/* Browsers without ::-webkit-scrollbar (Firefox) get the closest grey scrollbar they allow. */
+@supports not selector(::-webkit-scrollbar) {
+  * {
+    scrollbar-color: var(--w95-face) var(--w95-light);
+  }
+}

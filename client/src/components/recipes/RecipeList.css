@@ -1,0 +1,86 @@
+.recipe-list {
+  margin: 0;
+  padding: 2px;
+  list-style: none;
+}
+
+.recipe-list li + li {
+  border-top: 1px solid var(--w95-face);
+}
+
+.recipe-row {
+  display: flex;
+  align-items: stretch;
+  min-height: 72px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.recipe-row:focus-visible {
+  outline: 1px dotted #000;
+  outline-offset: -3px;
+}
+
+/* Photo in a sunken frame, like the featured cards on the home page. */
+.recipe-row__image {
+  flex: none;
+  align-self: center;
+  width: 64px;
+  height: 64px;
+  margin-left: 4px;
+  object-fit: cover;
+  border: 2px solid;
+  border-color: var(--w95-shadow) var(--w95-highlight) var(--w95-highlight) var(--w95-shadow);
+  background: var(--w95-light);
+}
+
+/* The placeholder brings its own sunken bevel. */
+.recipe-row__image.image-placeholder {
+  border: none;
+}
+
+.recipe-row__text {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 10px;
+}
+
+/* Windows-style selection highlight while pressed. */
+.recipe-row:active .recipe-row__text {
+  background: var(--w95-title);
+  color: #fff;
+}
+
+.recipe-row__name {
+  margin: 0 0 2px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.recipe-row__meta {
+  margin: 0 0 2px;
+  font-size: 12px;
+}
+
+.recipe-row__ingredients {
+  margin: 0;
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Rows with a remove button: the link fills the row and the × sits at its right edge. */
+.recipe-list li {
+  display: flex;
+  align-items: center;
+}
+
+.recipe-list li .recipe-row {
+  flex: 1;
+  min-width: 0;
+}
+
+.recipe-list__remove {
+  margin: 0 8px;
+}

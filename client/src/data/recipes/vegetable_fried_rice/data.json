@@ -1,0 +1,65 @@
+{
+    "name": "Vegetable Fried Rice",
+    "cuisine": "Chinese",
+    "description": "A great way to use up leftover rice, with egg, peas, carrot and a hit of soy and sesame.",
+    "instructions": [
+        {
+            "text": "Heat half the vegetable oil in a wok and scramble the eggs, then set them aside",
+            "timeRequired": 2
+        },
+        {
+            "text": "Add the rest of the oil and stir fry the garlic, diced carrot and frozen peas",
+            "timeRequired": 4
+        },
+        {
+            "text": "Add the cold cooked rice and stir fry, pressing it against the wok, until hot and slightly crisp",
+            "timeRequired": 5
+        },
+        {
+            "text": "Stir in the soy sauce, sesame oil and scrambled egg",
+            "timeRequired": 1
+        },
+        {
+            "text": "Finish with sliced green onion",
+            "timeRequired": 0
+        }
+    ],
+    "ingredientList": [
+        {
+            "Ingredient": "Rice",
+            "amount": "3 cups cooked, preferably a day old"
+        },
+        {
+            "Ingredient": "Eggs",
+            "amount": "2"
+        },
+        {
+            "Ingredient": "Frozen peas",
+            "amount": "1/2 cup"
+        },
+        {
+            "Ingredient": "Carrot",
+            "amount": "1"
+        },
+        {
+            "Ingredient": "Garlic",
+            "amount": "2 cloves"
+        },
+        {
+            "Ingredient": "Green onion",
+            "amount": "3 stalks"
+        },
+        {
+            "Ingredient": "Soy sauce",
+            "amount": "2 tablespoons"
+        },
+        {
+            "Ingredient": "Sesame oil",
+            "amount": "1 teaspoon"
+        },
+        {
+            "Ingredient": "Vegetable oil",
+            "amount": "2 tablespoons"
+        }
+    ]
+}

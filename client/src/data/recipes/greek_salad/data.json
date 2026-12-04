@@ -1,0 +1,73 @@
+{
+    "name": "Greek Salad",
+    "cuisine": "Greek",
+    "description": "A fresh, no-cook salad of tomato, cucumber, olives and feta with an oregano dressing.",
+    "instructions": [
+        {
+            "text": "Cut the tomatoes into wedges and the cucumber into thick half-moons",
+            "timeRequired": 5
+        },
+        {
+            "text": "Thinly slice the red onion and the bell pepper",
+            "timeRequired": 3
+        },
+        {
+            "text": "Combine the vegetables and olives in a large bowl",
+            "timeRequired": 0
+        },
+        {
+            "text": "Whisk the olive oil, red wine vinegar, oregano, salt and pepper and pour over the salad",
+            "timeRequired": 2
+        },
+        {
+            "text": "Top with a slab of feta and serve",
+            "timeRequired": 0
+        }
+    ],
+    "ingredientList": [
+        {
+            "Ingredient": "Tomato",
+            "amount": "4"
+        },
+        {
+            "Ingredient": "Cucumber",
+            "amount": "1"
+        },
+        {
+            "Ingredient": "Red onion",
+            "amount": "1/2"
+        },
+        {
+            "Ingredient": "Bell pepper",
+            "amount": "1"
+        },
+        {
+            "Ingredient": "Olives",
+            "amount": "1/2 cup"
+        },
+        {
+            "Ingredient": "Feta cheese",
+            "amount": "200 grams"
+        },
+        {
+            "Ingredient": "Olive oil",
+            "amount": "4 tablespoons"
+        },
+        {
+            "Ingredient": "Red wine vinegar",
+            "amount": "1 tablespoon"
+        },
+        {
+            "Ingredient": "Oregano",
+            "amount": "1 teaspoon"
+        },
+        {
+            "Ingredient": "Salt",
+            "amount": "to taste"
+        },
+        {
+            "Ingredient": "Black pepper",
+            "amount": "to taste"
+        }
+    ]
+}

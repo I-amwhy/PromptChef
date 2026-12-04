@@ -1,0 +1,13 @@
+.results-page__field {
+  flex: 1;
+  min-width: 0;
+}
+
+.results-page__count {
+  margin: 0 2px 8px;
+  font-size: 12px;
+}
+
+.results-page__empty {
+  margin: 16px 2px;
+}

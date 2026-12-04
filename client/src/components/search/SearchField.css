@@ -1,0 +1,69 @@
+.search-box {
+  position: relative;
+}
+
+.search-field {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 8px;
+  color: var(--w95-shadow);
+}
+
+.search-field svg {
+  flex: none;
+  width: 14px;
+  height: 14px;
+}
+
+.search-field input {
+  flex: 1;
+  min-width: 0;
+  height: 32px;
+  padding: 0;
+  border: none;
+  outline: none;
+  background: none;
+  color: #000;
+  /* 16px keeps iOS from zooming in on focus. */
+  font-size: 16px;
+}
+
+.search-field input::placeholder {
+  color: var(--w95-shadow);
+}
+
+.search-field input::-webkit-search-cancel-button {
+  display: none;
+}
+
+/* Small raised panel that drops down over the page under the field. */
+.search-box__popup {
+  position: absolute;
+  top: calc(100% + 2px);
+  left: 0;
+  right: 0;
+  z-index: 20;
+  padding: 4px 10px 10px;
+  background: var(--w95-face);
+  box-shadow: var(--bevel-window);
+}
+
+.search-box__popup[hidden] {
+  display: none;
+}
+
+.search-box__popup > .group-box {
+  margin-top: 14px;
+}
+
+.search-box__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.search-box__actions .btn {
+  min-width: 80px;
+}

@@ -1,0 +1,93 @@
+{
+    "name": "Chickpea Curry",
+    "cuisine": "Indian",
+    "description": "A cozy vegan curry of chickpeas and spinach in a spiced coconut sauce.",
+    "instructions": [
+        {
+            "text": "Cook the diced onion in the coconut oil until golden",
+            "timeRequired": 7
+        },
+        {
+            "text": "Add the garlic, ginger, curry powder, cumin and turmeric and cook until fragrant",
+            "timeRequired": 1
+        },
+        {
+            "text": "Stir in the diced tomatoes and coconut milk and bring to a simmer",
+            "timeRequired": 3
+        },
+        {
+            "text": "Add the chickpeas and simmer until the sauce thickens",
+            "timeRequired": 12
+        },
+        {
+            "text": "Stir in the spinach until wilted, then season with salt and lime juice",
+            "timeRequired": 2
+        },
+        {
+            "text": "Serve with basmati rice and cilantro",
+            "timeRequired": 0
+        }
+    ],
+    "ingredientList": [
+        {
+            "Ingredient": "Chickpeas",
+            "amount": "2 cans (400 grams each), drained"
+        },
+        {
+            "Ingredient": "Coconut milk",
+            "amount": "1 can (400 ml)"
+        },
+        {
+            "Ingredient": "Diced tomatoes",
+            "amount": "1 can (400 grams)"
+        },
+        {
+            "Ingredient": "Spinach",
+            "amount": "2 large handfuls"
+        },
+        {
+            "Ingredient": "Yellow onion",
+            "amount": "1"
+        },
+        {
+            "Ingredient": "Garlic",
+            "amount": "3 cloves"
+        },
+        {
+            "Ingredient": "Ginger",
+            "amount": "1 thumb-sized piece"
+        },
+        {
+            "Ingredient": "Curry powder",
+            "amount": "2 tablespoons"
+        },
+        {
+            "Ingredient": "Cumin",
+            "amount": "1 teaspoon"
+        },
+        {
+            "Ingredient": "Turmeric",
+            "amount": "1/2 teaspoon"
+        },
+        {
+            "Ingredient": "Coconut oil",
+            "amount": "1 tablespoon"
+        },
+        {
+            "Ingredient": "Lime juice",
+            "amount": "1 tablespoon"
+        },
+        {
+            "Ingredient": "Salt",
+            "amount": "to taste"
+        },
+        {
+            "Ingredient": "Basmati rice",
+            "amount": "300 grams"
+        },
+        {
+            "Ingredient": "Cilantro",
+            "amount": "a handful"
+        }
+    ]
+}

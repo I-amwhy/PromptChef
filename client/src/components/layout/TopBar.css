@@ -1,0 +1,30 @@
+.top-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: -8px -8px 8px;
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--w95-shadow);
+  box-shadow: 0 1px var(--w95-highlight);
+}
+
+.top-bar__end {
+  margin-left: auto;
+}
+
+/* A screen's name (and a line under it, such as a count) next to the back button. */
+.top-bar__heading {
+  min-width: 0;
+  margin-left: 4px;
+}
+
+.top-bar__title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.top-bar__subtitle {
+  margin: 0;
+  font-size: 12px;
+}

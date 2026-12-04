@@ -1,0 +1,101 @@
+{
+    "name": "Chicken Tikka Masala",
+    "cuisine": "Indian",
+    "description": "Yogurt-marinated chicken simmered in a rich, spiced tomato and cream sauce.",
+    "instructions": [
+        {
+            "text": "Cut the chicken thighs into chunks and marinate with the yogurt, half the garam masala, turmeric and salt",
+            "timeRequired": 15
+        },
+        {
+            "text": "Sear the chicken in a hot pan with the vegetable oil until charred in spots, then set aside",
+            "timeRequired": 8
+        },
+        {
+            "text": "In the same pan cook the diced onion until golden, then add garlic and ginger for 1 minute",
+            "timeRequired": 8
+        },
+        {
+            "text": "Stir in the tomato paste, cumin, paprika and remaining garam masala and cook for a minute",
+            "timeRequired": 1
+        },
+        {
+            "text": "Add the diced tomatoes and simmer until thickened",
+            "timeRequired": 10
+        },
+        {
+            "text": "Stir in the heavy cream and chicken and simmer until the chicken is cooked through",
+            "timeRequired": 8
+        },
+        {
+            "text": "Top with cilantro and serve with basmati rice",
+            "timeRequired": 0
+        }
+    ],
+    "ingredientList": [
+        {
+            "Ingredient": "Chicken thighs",
+            "amount": "700 grams"
+        },
+        {
+            "Ingredient": "Greek yogurt",
+            "amount": "1/2 cup"
+        },
+        {
+            "Ingredient": "Garam masala",
+            "amount": "2 teaspoons"
+        },
+        {
+            "Ingredient": "Turmeric",
+            "amount": "1 teaspoon"
+        },
+        {
+            "Ingredient": "Cumin",
+            "amount": "1 teaspoon"
+        },
+        {
+            "Ingredient": "Paprika",
+            "amount": "1 teaspoon"
+        },
+        {
+            "Ingredient": "Yellow onion",
+            "amount": "1"
+        },
+        {
+            "Ingredient": "Garlic",
+            "amount": "4 cloves"
+        },
+        {
+            "Ingredient": "Ginger",
+            "amount": "1 thumb-sized piece"
+        },
+        {
+            "Ingredient": "Tomato paste",
+            "amount": "2 tablespoons"
+        },
+        {
+            "Ingredient": "Diced tomatoes",
+            "amount": "1 can (400 grams)"
+        },
+        {
+            "Ingredient": "Heavy cream",
+            "amount": "1/2 cup"
+        },
+        {
+            "Ingredient": "Vegetable oil",
+            "amount": "2 tablespoons"
+        },
+        {
+            "Ingredient": "Cilantro",
+            "amount": "a handful"
+        },
+        {
+            "Ingredient": "Basmati rice",
+            "amount": "300 grams"
+        },
+        {
+            "Ingredient": "Salt",
+            "amount": "1 teaspoon"
+        }
+    ]
+}

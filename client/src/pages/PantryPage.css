@@ -1,0 +1,51 @@
+.pantry-page__add {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.pantry-page__add .ingredient-combobox {
+  flex: 1;
+  min-width: 0;
+}
+
+.pantry-page__message {
+  margin: 16px 2px 0;
+}
+
+.pantry-page__error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 6px 6px 6px 10px;
+  background: #fff;
+  border: 1px solid #000;
+  font-size: 13px;
+}
+
+.pantry-page__list {
+  margin: 12px 0 0;
+  padding: 2px;
+  list-style: none;
+}
+
+.pantry-page__list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 4px 4px 4px 10px;
+  font-size: 15px;
+}
+
+/* Alternate row shading, as in the Figma frame. */
+.pantry-page__list li:nth-child(odd) {
+  background: #ececec;
+}
+
+.pantry-page__list li span::before {
+  content: '•';
+  margin-right: 8px;
+}

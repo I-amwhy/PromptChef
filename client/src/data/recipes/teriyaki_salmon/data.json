@@ -1,0 +1,69 @@
+{
+    "name": "Teriyaki Salmon",
+    "cuisine": "Japanese",
+    "description": "Pan-seared salmon glazed in a sticky homemade teriyaki sauce, served over rice.",
+    "instructions": [
+        {
+            "text": "Start cooking the jasmine rice",
+            "timeRequired": 15
+        },
+        {
+            "text": "Mix the soy sauce, honey, rice vinegar, grated ginger and garlic in a small bowl",
+            "timeRequired": 2
+        },
+        {
+            "text": "Pat the salmon dry and sear it skin-side down in the vegetable oil until crisp",
+            "timeRequired": 4
+        },
+        {
+            "text": "Flip the salmon, pour in the sauce and simmer, spooning it over the fish until sticky",
+            "timeRequired": 4
+        },
+        {
+            "text": "Serve over rice, sprinkled with sesame seeds and green onion",
+            "timeRequired": 0
+        }
+    ],
+    "ingredientList": [
+        {
+            "Ingredient": "Salmon",
+            "amount": "2 fillets"
+        },
+        {
+            "Ingredient": "Soy sauce",
+            "amount": "3 tablespoons"
+        },
+        {
+            "Ingredient": "Honey",
+            "amount": "2 tablespoons"
+        },
+        {
+            "Ingredient": "Rice vinegar",
+            "amount": "1 tablespoon"
+        },
+        {
+            "Ingredient": "Ginger",
+            "amount": "1 teaspoon grated"
+        },
+        {
+            "Ingredient": "Garlic",
+            "amount": "1 clove"
+        },
+        {
+            "Ingredient": "Vegetable oil",
+            "amount": "1 tablespoon"
+        },
+        {
+            "Ingredient": "Jasmine rice",
+            "amount": "200 grams"
+        },
+        {
+            "Ingredient": "Sesame seeds",
+            "amount": "1 teaspoon"
+        },
+        {
+            "Ingredient": "Green onion",
+            "amount": "1 stalk"
+        }
+    ]
+}

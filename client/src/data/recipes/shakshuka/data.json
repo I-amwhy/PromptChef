@@ -1,0 +1,85 @@
+{
+    "name": "Shakshuka",
+    "cuisine": "Middle Eastern",
+    "description": "Eggs gently poached in a spiced tomato and pepper sauce. Great with crusty bread.",
+    "instructions": [
+        {
+            "text": "Cook the sliced onion and bell pepper in the olive oil until soft",
+            "timeRequired": 8
+        },
+        {
+            "text": "Add the garlic, cumin, smoked paprika and red pepper flakes and cook for a minute",
+            "timeRequired": 1
+        },
+        {
+            "text": "Pour in the diced tomatoes, season with salt and simmer until thickened",
+            "timeRequired": 10
+        },
+        {
+            "text": "Make small wells in the sauce and crack an egg into each",
+            "timeRequired": 1
+        },
+        {
+            "text": "Cover and cook until the whites are set but the yolks are still runny",
+            "timeRequired": 6
+        },
+        {
+            "text": "Crumble the feta over the top, scatter with parsley and serve with bread",
+            "timeRequired": 0
+        }
+    ],
+    "ingredientList": [
+        {
+            "Ingredient": "Eggs",
+            "amount": "4"
+        },
+        {
+            "Ingredient": "Diced tomatoes",
+            "amount": "1 can (400 grams)"
+        },
+        {
+            "Ingredient": "Yellow onion",
+            "amount": "1"
+        },
+        {
+            "Ingredient": "Bell pepper",
+            "amount": "1"
+        },
+        {
+            "Ingredient": "Garlic",
+            "amount": "3 cloves"
+        },
+        {
+            "Ingredient": "Cumin",
+            "amount": "1 teaspoon"
+        },
+        {
+            "Ingredient": "Smoked paprika",
+            "amount": "1 teaspoon"
+        },
+        {
+            "Ingredient": "Red pepper flakes",
+            "amount": "1/4 teaspoon"
+        },
+        {
+            "Ingredient": "Olive oil",
+            "amount": "2 tablespoons"
+        },
+        {
+            "Ingredient": "Feta cheese",
+            "amount": "50 grams"
+        },
+        {
+            "Ingredient": "Parsley",
+            "amount": "a handful"
+        },
+        {
+            "Ingredient": "Salt",
+            "amount": "to taste"
+        },
+        {
+            "Ingredient": "Bread",
+            "amount": "for serving"
+        }
+    ]
+}

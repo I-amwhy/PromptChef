@@ -1,0 +1,89 @@
+.recipe-page__name {
+  margin: 8px 0 2px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.recipe-page__meta {
+  margin: 0 0 10px;
+  font-size: 12px;
+}
+
+/* Photo in a sunken frame, like the image placeholder's bevel. */
+.recipe-page__image {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  max-height: 320px;
+  object-fit: cover;
+  border: 2px solid;
+  border-color: var(--w95-shadow) var(--w95-highlight) var(--w95-highlight) var(--w95-shadow);
+  background: var(--w95-light);
+}
+
+/* The placeholder brings its own sunken bevel, and centres its icon. */
+.recipe-page__image.image-placeholder {
+  display: flex;
+  border: none;
+}
+
+.recipe-page__description {
+  margin: 10px 2px 0;
+  line-height: 1.4;
+}
+
+.recipe-page__missing {
+  margin: 16px 2px 0;
+}
+
+/* Name on the left, amount on the right, with alternate row shading like the pantry list. */
+.recipe-page__ingredients {
+  margin: 0;
+  padding: 2px;
+  list-style: none;
+  background: #fff;
+  box-shadow: var(--bevel-sunken);
+}
+
+.recipe-page__ingredients li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px 8px;
+}
+
+.recipe-page__ingredients li:nth-child(odd) {
+  background: #ececec;
+}
+
+.recipe-page__amount {
+  text-align: right;
+  color: #404040;
+}
+
+.recipe-page__steps {
+  margin: 0;
+  padding: 0 0 0 24px;
+  line-height: 1.5;
+}
+
+.recipe-page__steps li + li {
+  margin-top: 6px;
+}
+
+.recipe-page__step-time {
+  color: #404040;
+  font-size: 12px;
+}
+
+/* Filled star in gold while the recipe is bookmarked. */
+.recipe-page__star[aria-pressed='true'] {
+  color: #b8860b;
+}
+
+.recipe-page__error {
+  margin: 0 2px 8px;
+  color: #800000;
+  font-size: 12px;
+}

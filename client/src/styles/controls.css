@@ -1,0 +1,145 @@
+/* Shared Windows 95 controls: buttons, sunken fields, group boxes, drop-down lists. */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 4px 12px;
+  border: none;
+  border-radius: 0;
+  background: var(--w95-face);
+  box-shadow: var(--bevel-raised);
+  color: #000;
+  text-decoration: none;
+  cursor: pointer;
+  user-select: none;
+}
+
+.btn:active {
+  box-shadow: var(--bevel-pressed);
+  padding: 5px 11px 3px 13px;
+}
+
+/* Toggle button that's switched on stays pushed in. */
+.btn--pressed {
+  box-shadow: var(--bevel-pressed);
+}
+
+.btn--pressed svg {
+  transform: translate(1px, 1px);
+}
+
+.btn:focus-visible {
+  outline: 1px dotted #000;
+  outline-offset: -5px;
+}
+
+/* Greyed-out "embossed" text, as on a disabled Windows 95 button. */
+.btn:disabled,
+.btn:disabled:active {
+  box-shadow: var(--bevel-raised);
+  padding: 4px 12px;
+  color: var(--w95-shadow);
+  text-shadow: 1px 1px var(--w95-highlight);
+  cursor: default;
+}
+
+.btn--icon,
+.btn--icon:active {
+  width: 32px;
+  height: 32px;
+  min-height: 0;
+  padding: 0;
+  flex: none;
+}
+
+.btn--icon svg {
+  width: 14px;
+  height: 14px;
+}
+
+.btn--icon:active svg {
+  transform: translate(1px, 1px);
+}
+
+.btn--small,
+.btn--small:active {
+  width: 24px;
+  height: 24px;
+}
+
+.btn--small svg {
+  width: 10px;
+  height: 10px;
+}
+
+/* Sunken white well: text fields and list boxes. */
+.field {
+  background: #fff;
+  box-shadow: var(--bevel-sunken);
+}
+
+/* Etched frame with a caption sitting on its top edge. */
+.group-box {
+  position: relative;
+  margin: 24px 0 0;
+  padding: 16px 12px 10px;
+  border: 1px solid var(--w95-shadow);
+  box-shadow: inset 1px 1px var(--w95-highlight), 1px 1px var(--w95-highlight);
+}
+
+.group-box__title {
+  position: absolute;
+  top: -0.7em;
+  left: 8px;
+  margin: 0;
+  padding: 0 4px;
+  background: var(--w95-face);
+  font-size: 14px;
+  font-weight: normal;
+}
+
+/* White list that drops down under a field (drop-down lists, search suggestions). */
+.dropdown-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: 1px solid #000;
+  background: #fff;
+}
+
+.dropdown-option {
+  padding: 6px 8px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.dropdown-option--active {
+  background: var(--w95-title);
+  color: #fff;
+}
+
+/* A line of text in place of an empty list ("Loading…", "No bookmarks yet…"). */
+.page-message {
+  margin: 16px 2px 0;
+}
+
+/* White banner for a problem reaching the server, with a Retry button on the right. */
+.error-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 4px 0 12px;
+  padding: 6px 6px 6px 10px;
+  background: #fff;
+  border: 1px solid #000;
+  font-size: 13px;
+}

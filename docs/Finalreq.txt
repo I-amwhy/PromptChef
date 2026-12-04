@@ -1,0 +1,10 @@
+Final req:
+- working search feature (Find the txt doc in the branch)
+- bookmark feature  (placed in both home page and )
+- recipe creator (within recipe creation tab). Plus sign there.
+- Within the recipe creation page:
+the creator UI wise is very similar to the recipe pages. With the name and descriptions replaced with fill reigons/
+The image  will be an upload to the website for change.
+ingredients is based off of the pantry ecosystem and data.
+the amount  for the ingredients is based off of the fill reigons 
+the steps is also fill reigons with individual steps  requiring a specific amount of time. it will be appended when the plus button is inputted

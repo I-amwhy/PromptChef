@@ -1,0 +1,77 @@
+{
+    "name": "Mushroom Risotto",
+    "cuisine": "Italian",
+    "description": "Creamy arborio rice slowly cooked with mushrooms, white wine and parmesan.",
+    "instructions": [
+        {
+            "text": "Warm the chicken broth in a saucepan and keep it at a gentle simmer",
+            "timeRequired": 0
+        },
+        {
+            "text": "Cook the sliced mushrooms in half the butter until browned, then set aside",
+            "timeRequired": 6
+        },
+        {
+            "text": "Soften the shallot in the olive oil, then add the arborio rice and toast for 2 minutes",
+            "timeRequired": 5
+        },
+        {
+            "text": "Pour in the white wine and stir until absorbed",
+            "timeRequired": 2
+        },
+        {
+            "text": "Add the broth one ladle at a time, stirring until each is absorbed before adding the next",
+            "timeRequired": 20
+        },
+        {
+            "text": "Stir in the mushrooms, remaining butter, parmesan and thyme, then season with salt and pepper",
+            "timeRequired": 2
+        }
+    ],
+    "ingredientList": [
+        {
+            "Ingredient": "Arborio rice",
+            "amount": "300 grams"
+        },
+        {
+            "Ingredient": "Mushrooms",
+            "amount": "300 grams"
+        },
+        {
+            "Ingredient": "Chicken broth",
+            "amount": "1 liter"
+        },
+        {
+            "Ingredient": "White wine",
+            "amount": "1/2 cup"
+        },
+        {
+            "Ingredient": "Shallot",
+            "amount": "2"
+        },
+        {
+            "Ingredient": "Butter",
+            "amount": "3 tablespoons"
+        },
+        {
+            "Ingredient": "Olive oil",
+            "amount": "1 tablespoon"
+        },
+        {
+            "Ingredient": "Parmesan",
+            "amount": "60 grams"
+        },
+        {
+            "Ingredient": "Thyme",
+            "amount": "3 sprigs"
+        },
+        {
+            "Ingredient": "Salt",
+            "amount": "to taste"
+        },
+        {
+            "Ingredient": "Black pepper",
+            "amount": "to taste"
+        }
+    ]
+}

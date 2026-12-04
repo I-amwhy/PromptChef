@@ -1,0 +1,73 @@
+{
+    "name": "Chocolate Chip Cookies",
+    "cuisine": "American",
+    "description": "Chewy in the middle, crisp at the edges, and loaded with chocolate chips.",
+    "instructions": [
+        {
+            "text": "Preheat the oven to 190 deg C (375 deg F) and line two trays with baking paper",
+            "timeRequired": 10
+        },
+        {
+            "text": "Beat the softened butter, brown sugar and granulated sugar until fluffy",
+            "timeRequired": 3
+        },
+        {
+            "text": "Beat in the eggs and vanilla",
+            "timeRequired": 1
+        },
+        {
+            "text": "Mix in the flour, baking soda and salt, then fold in the chocolate chips",
+            "timeRequired": 2
+        },
+        {
+            "text": "Scoop tablespoon-sized balls onto the trays, spaced well apart",
+            "timeRequired": 5
+        },
+        {
+            "text": "Bake until golden at the edges but still soft in the center",
+            "timeRequired": 10
+        },
+        {
+            "text": "Let the cookies cool on the tray before moving them",
+            "timeRequired": 5
+        }
+    ],
+    "ingredientList": [
+        {
+            "Ingredient": "All-purpose flour",
+            "amount": "2 1/4 cups"
+        },
+        {
+            "Ingredient": "Butter",
+            "amount": "1 cup, softened"
+        },
+        {
+            "Ingredient": "Brown sugar",
+            "amount": "3/4 cup"
+        },
+        {
+            "Ingredient": "Granulated sugar",
+            "amount": "1/2 cup"
+        },
+        {
+            "Ingredient": "Eggs",
+            "amount": "2"
+        },
+        {
+            "Ingredient": "Vanilla extract",
+            "amount": "2 teaspoons"
+        },
+        {
+            "Ingredient": "Baking soda",
+            "amount": "1 teaspoon"
+        },
+        {
+            "Ingredient": "Salt",
+            "amount": "1/2 teaspoon"
+        },
+        {
+            "Ingredient": "Chocolate chips",
+            "amount": "2 cups"
+        }
+    ]
+}

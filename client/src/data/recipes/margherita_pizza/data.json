@@ -1,0 +1,61 @@
+{
+    "name": "Margherita Pizza",
+    "cuisine": "Italian",
+    "description": "A classic pizza with tomato sauce, fresh mozzarella and basil on a crisp crust.",
+    "instructions": [
+        {
+            "text": "Preheat the oven as hot as it goes, ideally 250 deg C (480 deg F), with a tray inside",
+            "timeRequired": 15
+        },
+        {
+            "text": "Stretch the pizza dough into a thin round on a floured sheet of baking paper",
+            "timeRequired": 5
+        },
+        {
+            "text": "Spread the tomato sauce over the dough, leaving a border for the crust",
+            "timeRequired": 0
+        },
+        {
+            "text": "Tear the mozzarella over the top and drizzle with olive oil and a pinch of salt",
+            "timeRequired": 0
+        },
+        {
+            "text": "Slide onto the hot tray and bake until the crust is golden and the cheese bubbles",
+            "timeRequired": 10
+        },
+        {
+            "text": "Scatter fresh basil leaves over the pizza and serve",
+            "timeRequired": 0
+        }
+    ],
+    "ingredientList": [
+        {
+            "Ingredient": "Pizza dough",
+            "amount": "1 ball (about 250 grams)"
+        },
+        {
+            "Ingredient": "Tomato sauce",
+            "amount": "1/2 cup"
+        },
+        {
+            "Ingredient": "Mozzarella",
+            "amount": "125 grams"
+        },
+        {
+            "Ingredient": "Basil",
+            "amount": "a handful of leaves"
+        },
+        {
+            "Ingredient": "Olive oil",
+            "amount": "1 tablespoon"
+        },
+        {
+            "Ingredient": "All-purpose flour",
+            "amount": "for dusting"
+        },
+        {
+            "Ingredient": "Salt",
+            "amount": "a pinch"
+        }
+    ]
+}

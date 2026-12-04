@@ -1,0 +1,84 @@
+.home__title {
+  margin: 0;
+  padding: 16px 2px 8px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Rows separated by etched lines, like the Figma frame. */
+.home__featured {
+  margin: 0 -8px;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--w95-shadow);
+}
+
+.home__featured li {
+  border-bottom: 1px solid var(--w95-shadow);
+  box-shadow: inset 0 1px var(--w95-highlight);
+}
+
+.featured-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 10px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.featured-card:focus-visible {
+  outline: 1px dotted #000;
+  outline-offset: -3px;
+}
+
+.featured-card:active .featured-card__name,
+.featured-card:active .featured-card__meta,
+.featured-card:active .featured-card__ingredients {
+  background: var(--w95-title);
+  color: #fff;
+}
+
+/* Photo in a sunken frame, like the image placeholder's bevel. */
+.featured-card__image {
+  flex: none;
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border: 2px solid;
+  border-color: var(--w95-shadow) var(--w95-highlight) var(--w95-highlight) var(--w95-shadow);
+  background: var(--w95-light);
+}
+
+.featured-card__text {
+  min-width: 0;
+}
+
+.featured-card__name {
+  margin: 0 0 2px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.featured-card__meta {
+  margin: 0 0 2px;
+  font-size: 12px;
+}
+
+.featured-card__ingredients {
+  margin: 0;
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.home__nav {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.home__nav .btn {
+  min-height: 36px;
+}

@@ -1,0 +1,85 @@
+{
+    "name": "Chicken Stir Fry",
+    "cuisine": "Chinese",
+    "description": "A quick weeknight stir fry with tender chicken, crunchy vegetables and a savory soy-ginger sauce.",
+    "instructions": [
+        {
+            "text": "Slice the chicken breast into thin strips and toss with 1 tablespoon of the cornstarch",
+            "timeRequired": 5
+        },
+        {
+            "text": "Mix the soy sauce, oyster sauce, honey and remaining cornstarch with 3 tablespoons of water",
+            "timeRequired": 2
+        },
+        {
+            "text": "Heat the vegetable oil in a wok over high heat and stir fry the chicken until golden",
+            "timeRequired": 6
+        },
+        {
+            "text": "Add the garlic, ginger, broccoli, bell pepper and carrot and stir fry until just tender",
+            "timeRequired": 4
+        },
+        {
+            "text": "Pour in the sauce and toss until glossy and thickened",
+            "timeRequired": 2
+        },
+        {
+            "text": "Serve over rice and top with sliced green onion",
+            "timeRequired": 0
+        }
+    ],
+    "ingredientList": [
+        {
+            "Ingredient": "Chicken breast",
+            "amount": "500 grams"
+        },
+        {
+            "Ingredient": "Broccoli",
+            "amount": "1 head"
+        },
+        {
+            "Ingredient": "Bell pepper",
+            "amount": "1"
+        },
+        {
+            "Ingredient": "Carrot",
+            "amount": "1"
+        },
+        {
+            "Ingredient": "Garlic",
+            "amount": "3 cloves"
+        },
+        {
+            "Ingredient": "Ginger",
+            "amount": "1 thumb-sized piece"
+        },
+        {
+            "Ingredient": "Soy sauce",
+            "amount": "3 tablespoons"
+        },
+        {
+            "Ingredient": "Oyster sauce",
+            "amount": "1 tablespoon"
+        },
+        {
+            "Ingredient": "Honey",
+            "amount": "1 tablespoon"
+        },
+        {
+            "Ingredient": "Cornstarch",
+            "amount": "2 tablespoons"
+        },
+        {
+            "Ingredient": "Vegetable oil",
+            "amount": "2 tablespoons"
+        },
+        {
+            "Ingredient": "Green onion",
+            "amount": "2 stalks"
+        },
+        {
+            "Ingredient": "Rice",
+            "amount": "300 grams"
+        }
+    ]
+}

@@ -1,0 +1,77 @@
+{
+    "name": "Fluffy Pancakes",
+    "cuisine": "American",
+    "description": "Thick, fluffy buttermilk pancakes for a weekend breakfast.",
+    "instructions": [
+        {
+            "text": "Whisk the flour, sugar, baking powder, baking soda and salt in a large bowl",
+            "timeRequired": 2
+        },
+        {
+            "text": "In another bowl whisk the buttermilk, eggs, melted butter and vanilla",
+            "timeRequired": 2
+        },
+        {
+            "text": "Pour the wet ingredients into the dry and stir until just combined, leaving some lumps",
+            "timeRequired": 1
+        },
+        {
+            "text": "Let the batter rest while a pan heats over medium heat",
+            "timeRequired": 5
+        },
+        {
+            "text": "Cook 1/4 cup of batter at a time until bubbles form, then flip and cook until golden",
+            "timeRequired": 15
+        },
+        {
+            "text": "Serve warm with maple syrup and blueberries",
+            "timeRequired": 0
+        }
+    ],
+    "ingredientList": [
+        {
+            "Ingredient": "All-purpose flour",
+            "amount": "2 cups"
+        },
+        {
+            "Ingredient": "Granulated sugar",
+            "amount": "2 tablespoons"
+        },
+        {
+            "Ingredient": "Baking powder",
+            "amount": "2 teaspoons"
+        },
+        {
+            "Ingredient": "Baking soda",
+            "amount": "1/2 teaspoon"
+        },
+        {
+            "Ingredient": "Salt",
+            "amount": "1/2 teaspoon"
+        },
+        {
+            "Ingredient": "Buttermilk",
+            "amount": "2 cups"
+        },
+        {
+            "Ingredient": "Eggs",
+            "amount": "2"
+        },
+        {
+            "Ingredient": "Butter",
+            "amount": "3 tablespoons, melted"
+        },
+        {
+            "Ingredient": "Vanilla extract",
+            "amount": "1 teaspoon"
+        },
+        {
+            "Ingredient": "Maple syrup",
+            "amount": "for serving"
+        },
+        {
+            "Ingredient": "Blueberries",
+            "amount": "for serving"
+        }
+    ]
+}

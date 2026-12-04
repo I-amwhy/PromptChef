@@ -1,0 +1,29 @@
+/* Windows 95 look: a grey "face" colour, bevelled edges drawn with inset shadows, navy title bars. */
+:root {
+  --w95-face: #c0c0c0;
+  --w95-light: #dfdfdf;
+  --w95-highlight: #fff;
+  --w95-shadow: #808080;
+  --w95-dark: #0a0a0a;
+  --w95-title: #000080;
+  --w95-desktop: #008080;
+
+  --bevel-raised:
+    inset -1px -1px var(--w95-dark), inset 1px 1px var(--w95-highlight),
+    inset -2px -2px var(--w95-shadow), inset 2px 2px var(--w95-light);
+  --bevel-pressed:
+    inset -1px -1px var(--w95-highlight), inset 1px 1px var(--w95-dark),
+    inset -2px -2px var(--w95-light), inset 2px 2px var(--w95-shadow);
+  --bevel-sunken:
+    inset -1px -1px var(--w95-highlight), inset 1px 1px var(--w95-shadow),
+    inset -2px -2px var(--w95-light), inset 2px 2px var(--w95-dark);
+  --bevel-window:
+    inset -1px -1px var(--w95-dark), inset 1px 1px var(--w95-light),
+    inset -2px -2px var(--w95-shadow), inset 2px 2px var(--w95-highlight);
+
+  font-family: 'Microsoft Sans Serif', 'MS Sans Serif', Tahoma, Geneva, 'Segoe UI', sans-serif;
+  font-size: 14px;
+  color: #000;
+  background: var(--w95-desktop);
+  -webkit-tap-highlight-color: transparent;
+}

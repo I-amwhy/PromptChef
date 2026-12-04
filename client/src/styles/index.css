@@ -1,0 +1,5 @@
+/* Global styles, imported once from main.tsx. Component styles live next to each component. */
+@import './theme.css';
+@import './base.css';
+@import './controls.css';
+@import './scrollbars.css';

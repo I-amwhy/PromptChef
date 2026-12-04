@@ -1,0 +1,13 @@
+.image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--w95-light);
+  box-shadow: var(--bevel-sunken);
+  color: var(--w95-shadow);
+}
+
+.image-placeholder svg {
+  width: min(40%, 48px);
+  height: auto;
+}
